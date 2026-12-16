@@ -246,7 +246,7 @@
   ],
   "decimales": 2,
   "corte": "noviembre 2026",
-  "actualizado": "2026-12-15"
+  "actualizado": "2026-12-16"
  },
  "desocupacion": {
   "meses": [
@@ -617,6 +617,6 @@
   ],
   "decimales": 1,
   "corte": "octubre 2026",
-  "actualizado": "2026-12-15"
+  "actualizado": "2026-12-16"
  }
 }
